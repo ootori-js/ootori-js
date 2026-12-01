@@ -1,5 +1,5 @@
 {
- "key": "db850791",
+ "key": "daa9fe54",
  "stars": 0,
  "contributions": 177,
  "repos": 5,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
