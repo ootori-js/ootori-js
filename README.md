@@ -4,9 +4,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<a href="https://github.com/ootori-js/anki-ai-flash-cards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-anki-ai-flash-cards-dark.svg"><img src="assets/project-anki-ai-flash-cards-light.svg" width="49%" alt="anki-ai-flash-cards"></picture></a>&nbsp;<a href="https://github.com/ootori-js/ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-dark.svg"><img src="assets/project-ai-light.svg" width="49%" alt="ai"></picture></a>
+<a href="https://github.com/ootori-js/anki-ai-flash-cards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-anki-ai-flash-cards-dark.svg"><img src="assets/project-anki-ai-flash-cards-light.svg" width="49%" alt="anki-ai-flash-cards"></picture></a>&nbsp;<a href="https://github.com/ootori-js/pcb-esp32-avec-lan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pcb-esp32-avec-lan-dark.svg"><img src="assets/project-pcb-esp32-avec-lan-light.svg" width="49%" alt="pcb-esp32-avec-lan"></picture></a>
 
-<a href="https://github.com/ootori-js/pcb-esp32-avec-lan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pcb-esp32-avec-lan-dark.svg"><img src="assets/project-pcb-esp32-avec-lan-light.svg" width="49%" alt="pcb-esp32-avec-lan"></picture></a>&nbsp;<a href="https://github.com/ootori-js/pcb-clavier-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pcb-clavier-dark.svg"><img src="assets/project-pcb-clavier-light.svg" width="49%" alt="pcb-clavier-"></picture></a>
+<a href="https://github.com/ootori-js/pcb-clavier-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pcb-clavier-dark.svg"><img src="assets/project-pcb-clavier-light.svg" width="49%" alt="pcb-clavier-"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 

@@ -1,39 +1,10 @@
 {
- "key": "aabe941a",
+ "key": "21436c6b",
  "stars": 0,
  "contributions": 177,
- "repos": 5,
+ "repos": 4,
  "followers": 1,
- "languages": [
-  [
-   "TypeScript",
-   39360848
-  ],
-  [
-   "JavaScript",
-   2945330
-  ],
-  [
-   "Python",
-   1505910
-  ],
-  [
-   "HTML",
-   192906
-  ],
-  [
-   "CSS",
-   18543
-  ],
-  [
-   "Mermaid",
-   7670
-  ],
-  [
-   "C",
-   5587
-  ]
- ],
+ "languages": [],
  "days": [
   [
    {
@@ -171,15 +142,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "ai",
-   "url": "https://github.com/ootori-js/ai",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   }
  ]
