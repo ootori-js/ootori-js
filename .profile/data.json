@@ -1,5 +1,5 @@
 {
- "key": "410fac42",
+ "key": "5bdc7446",
  "stars": 0,
  "contributions": 177,
  "repos": 4,
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
